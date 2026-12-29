@@ -1,0 +1,8 @@
+EN PROCESO — PUBLICACIÓN GRATUITA
+1. Abre index.html en tu navegador para revisar el sitio.
+2. Crea una cuenta gratuita en github.com y un repositorio público llamado en-proceso (o el nombre que prefieras).
+3. Sube index.html, style.css, contenido.js y la carpeta assets completa a la raíz del repositorio.
+4. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+5. GitHub mostrará la dirección pública cuando termine el despliegue.
+Para actualizar: edita contenido.js y sube los nuevos PDF a assets. Los episodios pueden usar enlaces de YouTube o Spotify. No hay panel de administración ni almacenamiento privado: los archivos del repositorio son públicos.
+Verifica el usuario de YouTube @jesudcortez antes de publicar. El PDF incluido es la edición de impresión con contactos; puedes sustituirlo por una edición digital cuando esté disponible.

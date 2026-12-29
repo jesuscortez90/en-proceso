@@ -1,0 +1,718 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Volver a Empezar | Jesús Cortez</title>
+
+<meta name="description" content="Tu historia no ha terminado. Descarga Volver a Empezar, un devocional gratuito de Jesús Cortez.">
+
+<meta name="theme-color" content="#18272F">
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<meta property="og:title" content="Volver a Empezar — Jesús Cortez">
+<meta property="og:description" content="Tu historia no ha terminado. Un devocional para renovar tu esperanza en Jesucristo.">
+<meta property="og:image" content="https://jesuscortez90.github.io/en-proceso/portada.png">
+<meta property="og:url" content="https://jesuscortez90.github.io/en-proceso/volver-a-empezar.html">
+<meta property="og:type" content="website">
+
+<style>
+
+:root {
+    --dark: #18272F;
+    --blue: #263C49;
+    --olive: #414D36;
+    --sand: #D8C8B4;
+    --cream: #F5F2EB;
+    --soft: #A6BCD1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--dark);
+    color: var(--cream);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-decoration: none;
+}
+
+.home-link {
+    font-size: 13px;
+    text-decoration: none;
+    color: var(--sand);
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 120px 25px 100px;
+    background:
+        radial-gradient(
+            ellipse at 50% 90%,
+            rgba(216,200,180,.45),
+            transparent 50%
+        ),
+        linear-gradient(
+            180deg,
+            #101C23 0%,
+            #263C49 50%,
+            #414D36 100%
+        );
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,.15),
+        transparent 45%,
+        rgba(0,0,0,.55)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+    animation: appear 1.5s ease both;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--sand);
+}
+
+h1, h2, blockquote {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: clamp(60px, 11vw, 145px);
+    line-height: .95;
+    letter-spacing: -3px;
+    margin: 35px 0;
+}
+
+h1 em {
+    color: var(--sand);
+    font-weight: normal;
+}
+
+.hero-subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(22px, 3vw, 32px);
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--dark);
+    padding: 17px 32px;
+    border: 1px solid var(--cream);
+    border-radius: 3px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .3s ease;
+}
+
+.btn:hover {
+    background: var(--sand);
+    border-color: var(--sand);
+    transform: translateY(-3px);
+}
+
+.note {
+    color: var(--sand);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--sand);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-decoration: none;
+    z-index: 2;
+}
+
+.scroll span {
+    display: block;
+    font-size: 25px;
+}
+
+.intro {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 110px 25px;
+}
+
+h2 {
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.intro p:not(.eyebrow) {
+    color: var(--soft);
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 17px;
+}
+
+.line {
+    width: 60px;
+    height: 1px;
+    background: var(--sand);
+    margin: 35px auto;
+}
+
+.book-section {
+    background: var(--blue);
+    padding: 90px 6%;
+}
+
+.book-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.book-image {
+    text-align: center;
+    position: relative;
+}
+
+.book-image::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background: radial-gradient(
+        ellipse,
+        rgba(216,200,180,.18),
+        transparent 65%
+    );
+}
+
+.book-image img {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 3px;
+    box-shadow: 20px 25px 60px rgba(0,0,0,.5);
+    transition: transform .4s ease;
+}
+
+.book-image img:hover {
+    transform: translateY(-7px);
+}
+
+.book-info p {
+    color: var(--soft);
+}
+
+.book-info .eyebrow {
+    color: var(--sand);
+}
+
+.book-info .note {
+    color: var(--sand);
+}
+
+.scripture {
+    background: var(--olive);
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.scripture blockquote {
+    max-width: 850px;
+    margin: 25px auto;
+    font-size: clamp(35px, 6vw, 65px);
+    font-style: italic;
+    line-height: 1.2;
+}
+
+.scripture cite {
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--sand);
+}
+
+.final-cta {
+    text-align: center;
+    padding: 100px 25px;
+    background: radial-gradient(
+        ellipse at bottom,
+        #263C49,
+        #18272F 75%
+    );
+}
+
+.final-cta p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: var(--soft);
+}
+
+.final-cta .btn {
+    margin: 15px 0;
+}
+
+.author {
+    padding: 75px 25px;
+    background: var(--cream);
+    color: var(--blue);
+    text-align: center;
+}
+
+.author .eyebrow {
+    color: var(--olive);
+}
+
+.author img {
+    width: 190px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.author p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.author a {
+    color: var(--olive);
+    text-underline-offset: 5px;
+}
+
+footer {
+    background: #101C23;
+    padding: 45px 25px;
+    text-align: center;
+}
+
+footer strong {
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+footer p {
+    color: var(--sand);
+    font-size: 13px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.social a {
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.social a:hover {
+    color: var(--sand);
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .brand {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero {
+        padding: 100px 20px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        text-align: center;
+    }
+
+    .book-image img {
+        max-width: 260px;
+    }
+
+    .intro,
+    .scripture,
+    .final-cta {
+        padding: 75px 25px;
+    }
+
+    .book-section {
+        padding: 70px 25px;
+    }
+
+    .btn {
+        max-width: 340px;
+        width: 100%;
+    }
+
+    .eyebrow {
+        letter-spacing: 2px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <a class="brand" href="index.html">
+        JESÚS CORTEZ
+    </a>
+
+    <a class="home-link" href="index.html">
+        Volver al inicio
+    </a>
+
+</header>
+
+<main>
+
+<!-- PORTADA CINEMATOGRÁFICA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            UN DEVOCIONAL PARA TU VIDA
+        </p>
+
+        <h1>
+            Volver a<br>
+            <em>empezar.</em>
+        </h1>
+
+        <p class="hero-subtitle">
+            Tu historia no ha terminado.
+        </p>
+
+        <a class="btn" href="volver-a-empezar.pdf" download>
+            Descargar devocional
+        </a>
+
+        <p class="note">
+            EDICIÓN DIGITAL · GRATUITA
+        </p>
+
+    </div>
+
+    <a class="scroll" href="#historia">
+        DESCUBRE MÁS
+        <span>↓</span>
+    </a>
+
+</section>
+
+<!-- MENSAJE PRINCIPAL -->
+
+<section class="intro" id="historia">
+
+    <p class="eyebrow">
+        01 / UNA NUEVA OPORTUNIDAD
+    </p>
+
+    <h2>
+        Hay historias que necesitan un nuevo capítulo.
+    </h2>
+
+    <div class="line"></div>
+
+    <p>
+        A veces la vida cambia sin pedirnos permiso.
+        Nuestros planes toman otros caminos,
+        las circunstancias nos desafían
+        y comenzamos a preguntarnos qué sigue.
+    </p>
+
+    <p>
+        Pero nuestros errores, nuestras pérdidas
+        y nuestras temporadas difíciles
+        no tienen la última palabra.
+    </p>
+
+    <h2 style="font-size:32px;color:#D8C8B4;">
+        Dios no ha terminado su obra en ti.
+    </h2>
+
+</section>
+
+<!-- PRESENTACIÓN DEL DEVOCIONAL -->
+
+<section class="book-section" id="devocional">
+
+    <div class="book-grid">
+
+        <div class="book-image">
+
+            <img src="portada.png"
+                 alt="Portada original del devocional Volver a Empezar"
+                 loading="lazy">
+
+        </div>
+
+        <div class="book-info">
+
+            <p class="eyebrow">
+                02 / EL DEVOCIONAL
+            </p>
+
+            <h2>
+                Una invitación a comenzar de nuevo.
+            </h2>
+
+            <p>
+                Volver a Empezar nace con el deseo
+                de acompañarte en aquellas temporadas
+                en las que necesitas renovar tu esperanza,
+                fortalecer tu fe y recordar quién eres en Cristo.
+            </p>
+
+            <p>
+                A través de la reflexión y la Palabra de Dios,
+                encontrarás una invitación a mirar hacia adelante
+                y caminar de la mano de Jesucristo.
+            </p>
+
+            <a class="btn" href="volver-a-empezar.pdf" download>
+                Obtener mi ejemplar
+            </a>
+
+            <p class="note">
+                PDF · SIN COSTO · SIN REGISTRO
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TEXTO BÍBLICO -->
+
+<section class="scripture">
+
+    <p class="eyebrow">
+        UNA PROMESA DE ESPERANZA
+    </p>
+
+    <blockquote>
+        «He aquí que yo hago cosa nueva».
+    </blockquote>
+
+    <cite>
+        ISAÍAS 43:19 — RVR1960
+    </cite>
+
+</section>
+
+<!-- INVITACIÓN FINAL -->
+
+<section class="final-cta">
+
+    <p class="eyebrow">
+        03 / TU PRÓXIMO PASO
+    </p>
+
+    <h2>
+        No necesitas tener todo resuelto para comenzar.
+    </h2>
+
+    <p>
+        Dedica un momento para estar con Dios,
+        escuchar su Palabra y renovar tu esperanza.
+        Que este devocional sea una herramienta
+        para fortalecer tu relación con Jesucristo.
+    </p>
+
+    <a class="btn" href="volver-a-empezar.pdf" download>
+        Quiero volver a empezar
+    </a>
+
+    <p class="note">
+        DESCARGA DIGITAL GRATUITA
+    </p>
+
+</section>
+
+<!-- AUTOR -->
+
+<section class="author">
+
+    <img src="logo-horizontal.png"
+         alt="Jesús Cortez"
+         loading="lazy">
+
+    <p class="eyebrow">
+        SOBRE EL AUTOR
+    </p>
+
+    <h2>
+        Jesús Cortez
+    </h2>
+
+    <p>
+        Esposo, cristiano y apasionado por el crecimiento
+        personal, la formación y el acompañamiento de personas.
+        Creo en Jesucristo, mi Señor y Salvador,
+        como el fundamento de mi vida, mi identidad y mi propósito.
+    </p>
+
+    <p>
+        Mi deseo es compartir herramientas,
+        acompañar historias y señalar a Cristo
+        como nuestra verdadera esperanza.
+    </p>
+
+    <p>
+        <em>
+            Acompañando procesos, despertando propósito.
+        </em>
+    </p>
+
+    <a href="index.html#sobre-mi">
+        Conoce más sobre mí
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <strong>JESÚS CORTEZ</strong>
+
+    <p>
+        Fe · Identidad · Crecimiento personal
+    </p>
+
+    <div class="social">
+
+        <a href="https://www.instagram.com/soycortezjesus/">
+            Instagram
+        </a>
+
+        <a href="https://www.youtube.com/@jesudcortez">
+            YouTube
+        </a>
+
+        <a href="mailto:soyjesuscortez90@gmail.com">
+            Contacto
+        </a>
+
+    </div>
+
+    <p>© 2027 Jesús Cortez</p>
+
+</footer>
+
+</body>
+</html>

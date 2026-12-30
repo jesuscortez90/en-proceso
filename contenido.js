@@ -34,13 +34,16 @@ const eventos = [
 ];
 
 const articulos = [
+
+const articulos = [
     {
-        titulo: 'Volver a empezar',
-        tipo: 'REFLEXIÓN',
-        descripcion: 'Comenzar de nuevo no significa borrar tu historia. Significa permitir que Dios siga trabajando en ella.',
-        url: 'volver-a-empezar.html'
+        titulo: 'Palabras para el camino',
+        tipo: 'CUADERNO EDITORIAL',
+        descripcion: 'Reflexiones sobre la fe, la identidad, el propósito y los procesos de la vida desde una perspectiva centrada en Jesucristo.',
+        url: 'reflexiones.html'
     }
 ];
+
 
 function render(id, items, label) {
 

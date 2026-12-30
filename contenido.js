@@ -34,8 +34,6 @@ const eventos = [
 ];
 
 const articulos = [
-
-const articulos = [
     {
         titulo: 'Palabras para el camino',
         tipo: 'CUADERNO EDITORIAL',
@@ -43,7 +41,6 @@ const articulos = [
         url: 'reflexiones.html'
     }
 ];
-
 
 function render(id, items, label) {
 
@@ -106,7 +103,7 @@ function render(id, items, label) {
 render('materiales', materiales, 'Conocer devocional');
 render('episodios', episodios, 'Escuchar episodio');
 render('eventos', eventos, 'Consultar');
-render('articulos', articulos, 'Leer más');
+render('articulos', articulos, 'Explorar reflexiones');
 
 const menu = document.getElementById('menu');
 const nav = document.getElementById('nav');

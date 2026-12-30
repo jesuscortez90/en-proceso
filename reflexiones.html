@@ -1,0 +1,611 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Palabras para el camino | Jesús Cortez</title>
+
+<meta name="description" content="Artículos y reflexiones sobre fe, identidad, propósito y crecimiento personal desde una perspectiva cristiana.">
+
+<link rel="icon" href="favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --oliva: #414D36;
+    --petroleo: #263C49;
+    --arena: #D8C8B4;
+    --marfil: #F5F2EB;
+    --carbon: #222222;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--marfil);
+    color: var(--carbon);
+    font-family: Montserrat, sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: var(--petroleo);
+}
+
+header img {
+    width: 160px;
+}
+
+header a {
+    color: var(--marfil);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.hero {
+    padding: 95px 8%;
+    text-align: center;
+    background: var(--oliva);
+    color: var(--marfil);
+}
+
+.etiqueta {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+h1, h2, h3 {
+    font-family: Lora, serif;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    margin: 25px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #E4E6DB;
+}
+
+.contenedor {
+    max-width: 1150px;
+    margin: auto;
+    padding: 60px 6%;
+}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.filtros button {
+    padding: 10px 20px;
+    border: 1px solid var(--oliva);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--oliva);
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.filtros button.activo {
+    background: var(--oliva);
+    color: white;
+}
+
+.articulo {
+    border: 1px solid #D6D5CC;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.portada-editorial {
+    min-height: 300px;
+    background: radial-gradient(
+        ellipse at 80% 20%,
+        #78836A,
+        #414D36 45%,
+        #263C49
+    );
+    color: var(--marfil);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 45px;
+}
+
+.portada-editorial h2 {
+    font-size: clamp(32px, 5vw, 60px);
+    max-width: 650px;
+    margin: 20px 0;
+}
+
+.contenido {
+    padding: 35px;
+}
+
+.contenido h2 {
+    font-size: 32px;
+    color: var(--petroleo);
+    margin: 15px 0;
+}
+
+.meta {
+    font-size: 12px;
+    color: #62665C;
+    margin: 20px 0;
+}
+
+.boton {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--oliva);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.lectura {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 50px 7%;
+    background: white;
+    border-radius: 6px;
+}
+
+.lectura h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    color: var(--petroleo);
+    margin: 20px 0;
+}
+
+.lectura h3 {
+    font-size: 25px;
+    color: var(--oliva);
+    margin: 35px 0 15px;
+}
+
+.lectura p {
+    margin: 20px 0;
+    font-size: 16px;
+}
+
+blockquote {
+    border-left: 4px solid var(--oliva);
+    padding: 25px;
+    margin: 30px 0;
+    background: var(--marfil);
+    font-family: Lora, serif;
+    font-style: italic;
+    font-size: 22px;
+}
+
+blockquote cite {
+    display: block;
+    font-size: 12px;
+    font-style: normal;
+    margin-top: 15px;
+}
+
+.firma {
+    font-family: Lora, serif;
+    font-size: 28px;
+    font-style: italic;
+    color: var(--oliva);
+}
+
+.recurso {
+    background: var(--petroleo);
+    color: var(--marfil);
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.recurso h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.recurso .boton {
+    background: var(--arena);
+    color: var(--carbon);
+}
+
+footer {
+    padding: 35px 20px;
+    background: #192A31;
+    color: var(--arena);
+    text-align: center;
+    font-size: 12px;
+}
+
+footer a {
+    color: var(--marfil);
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media(max-width: 700px) {
+
+    header img {
+        width: 120px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .portada-editorial {
+        padding: 30px;
+        min-height: 260px;
+    }
+
+    .contenido {
+        padding: 25px;
+    }
+
+    .lectura {
+        padding: 35px 6%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="logo-horizontal.png"
+             alt="Jesús Cortez - En Proceso">
+    </a>
+
+    <a href="index.html">Volver al inicio</a>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <span class="etiqueta">
+        En Proceso · Cuaderno editorial
+    </span>
+
+    <h1>Palabras para<br>el camino.</h1>
+
+    <p>
+        Reflexiones sobre la fe, la identidad
+        y los procesos de la vida desde una
+        perspectiva centrada en Jesucristo.
+    </p>
+
+</section>
+
+<section class="contenedor">
+
+    <div class="filtros">
+
+        <button class="activo"
+                data-filtro="todos"
+                aria-pressed="true">
+            Todos
+        </button>
+
+        <button data-filtro="fe"
+                aria-pressed="false">Fe</button>
+
+        <button data-filtro="identidad"
+                aria-pressed="false">Identidad</button>
+
+        <button data-filtro="proposito"
+                aria-pressed="false">Propósito</button>
+
+        <button data-filtro="liderazgo"
+                aria-pressed="false">Liderazgo</button>
+
+    </div>
+
+    <article class="articulo"
+             data-categoria="fe proposito">
+
+        <div class="portada-editorial">
+
+            <span class="etiqueta">
+                Artículo 001 · Fe y propósito
+            </span>
+
+            <h2>
+                Volver a empezar no significa
+                comenzar desde cero.
+            </h2>
+
+            <span>Jesús Cortez</span>
+
+        </div>
+
+        <div class="contenido">
+
+            <span class="etiqueta">
+                Reflexión destacada
+            </span>
+
+            <h2>Un nuevo comienzo</h2>
+
+            <p>
+                Dios puede utilizar nuestra historia,
+                incluso sus capítulos más difíciles,
+                para enseñarnos a caminar de una
+                manera diferente.
+            </p>
+
+            <p class="meta">
+                Por Jesús Cortez · Enero 2027
+            </p>
+
+            <a class="boton" href="#articulo-001">
+                Leer artículo completo
+            </a>
+
+        </div>
+
+    </article>
+
+    <p id="sin-resultados" hidden>
+        Próximamente encontrarás nuevas reflexiones
+        en esta categoría.
+    </p>
+
+    <article class="lectura"
+             id="articulo-001"
+             data-categoria="fe proposito">
+
+        <span class="etiqueta">
+            Fe y propósito · 001
+        </span>
+
+        <h2>
+            Volver a empezar no significa
+            comenzar desde cero.
+        </h2>
+
+        <p class="meta">
+            Por Jesús Cortez
+        </p>
+
+        <p>
+            Muchas veces pensamos que comenzar de
+            nuevo significa olvidar lo vivido,
+            borrar nuestros errores y recuperar
+            el tiempo perdido. Sin embargo,
+            nuestra historia no desaparece
+            cuando decidimos avanzar.
+        </p>
+
+        <p>
+            Llegamos a cada nueva etapa con
+            experiencias, aprendizajes, heridas
+            y preguntas. Y es precisamente allí
+            donde necesitamos reconocer nuestra
+            dependencia de Jesucristo.
+        </p>
+
+        <blockquote>
+
+            Olvidando ciertamente lo que queda atrás,
+            y extendiéndome a lo que está delante,
+            prosigo a la meta.
+
+            <cite>
+                Filipenses 3:13-14 · RVR1960, fragmento
+            </cite>
+
+        </blockquote>
+
+        <h3>1. Tu pasado no tiene la última palabra</h3>
+
+        <p>
+            Pablo no escribió estas palabras
+            desde una vida perfecta. Su historia
+            incluía errores y decisiones que
+            marcaron profundamente su caminar.
+            Sin embargo, su encuentro con Cristo
+            transformó la dirección de su vida.
+        </p>
+
+        <p>
+            El propósito de Pablo no era
+            simplemente alcanzar nuevas metas
+            personales, sino conocer a Cristo
+            y perseverar en su llamado.
+        </p>
+
+        <h3>2. Comenzar también implica aprender</h3>
+
+        <p>
+            No todo lo que vivimos fue bueno.
+            Tampoco necesitamos justificar
+            aquello que nos hizo daño.
+            Pero podemos aprender de nuestra
+            historia sin permitir que ella
+            determine todas nuestras decisiones.
+        </p>
+
+        <p>
+            La madurez espiritual implica
+            reconocer nuestros errores,
+            recibir la gracia de Dios y
+            responder con obediencia.
+        </p>
+
+        <h3>3. Nuestra esperanza está en Cristo</h3>
+
+        <p>
+            Un nuevo año puede representar
+            una oportunidad, pero nuestra
+            verdadera esperanza no depende
+            de una fecha en el calendario.
+            Depende de Jesucristo.
+        </p>
+
+        <p>
+            En Él encontramos perdón,
+            reconciliación con Dios y una
+            nueva manera de vivir.
+            Como enseña 2 Corintios 5:17,
+            nuestra nueva identidad tiene
+            su fundamento en estar en Cristo.
+        </p>
+
+        <h3>Una pregunta para el camino</h3>
+
+        <p>
+            ¿Qué necesitas entregar hoy a Dios
+            para continuar caminando con fe,
+            responsabilidad y esperanza?
+        </p>
+
+        <p>
+            No necesitas tener todas las
+            respuestas para dar el siguiente
+            paso. Necesitas recordar en quién
+            has depositado tu confianza.
+        </p>
+
+        <p class="firma">Jesús Cortez</p>
+
+        <p class="meta">
+            Acompañando procesos,
+            despertando propósito.
+        </p>
+
+    </article>
+
+</section>
+
+<section class="recurso">
+
+    <span class="etiqueta">
+        Continúa tu proceso
+    </span>
+
+    <h2>Volver a Empezar</h2>
+
+    <p>
+        Conoce nuestro devocional gratuito
+        de siete días.
+    </p>
+
+    <a class="boton"
+       href="volver-a-empezar.html">
+        Conocer el devocional
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>Jesús Cortez | En Proceso</p>
+
+    <p>
+        Acompañando procesos,
+        despertando propósito.
+    </p>
+
+    <br>
+
+    <a href="index.html">Inicio</a>
+    ·
+    <a href="https://www.instagram.com/soycortezjesus/">
+        Instagram
+    </a>
+
+    <p>© 2027 Jesús Cortez</p>
+
+</footer>
+
+<script>
+
+const botones = document.querySelectorAll(
+    "[data-filtro]"
+);
+
+const articulos = document.querySelectorAll(
+    "[data-categoria]"
+);
+
+botones.forEach(boton => {
+
+    boton.addEventListener("click", () => {
+
+        botones.forEach(b => {
+            b.classList.remove("activo");
+            b.setAttribute("aria-pressed", "false");
+        });
+
+        boton.classList.add("activo");
+        boton.setAttribute("aria-pressed", "true");
+
+        const filtro = boton.dataset.filtro;
+        let visibles = 0;
+
+        articulos.forEach(articulo => {
+
+            const categorias =
+                articulo.dataset.categoria.split(" ");
+
+            const mostrar =
+                filtro === "todos" ||
+                categorias.includes(filtro);
+
+            articulo.hidden = !mostrar;
+
+            if (mostrar) visibles++;
+
+        });
+
+        document.getElementById(
+            "sin-resultados"
+        ).hidden = visibles > 0;
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
